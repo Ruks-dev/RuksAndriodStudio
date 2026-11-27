@@ -1,0 +1,2 @@
+# RuksAndriodStudio
+my  tipcalc
